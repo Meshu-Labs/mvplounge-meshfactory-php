@@ -20,7 +20,7 @@ This is the single working list for ElementFactory implementation work. Each row
 - Tiers: Unbound 3, Stub 94, Family 37, Behavioral 13
 - Spec attributes not yet modeled across curated elements: 105 (a trailing `*` means the attribute is also missing from `FactoryElementAttribute`)
 - Attributes allowed by a class but not defined for its element by the HTML Standard: 115
-- Void elements that render a closing tag: Img, Area, Base, Br, Col, Embed, Hr, Link, Meta, Param, Source, Track, Wbr
+- Void elements that render a closing tag: Base, Link, Meta, Param
 
 | Domain | Concrete classes |
 |---|---:|
